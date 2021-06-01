@@ -1,4 +1,4 @@
-[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/digitizer_1.png]]
+[[https://github.com/fahsuanlin/tw_manuals/blob/master/images/digitizer_1.png]]
 
 ## 1. PATRIOT接線準備
 
