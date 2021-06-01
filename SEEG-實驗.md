@@ -1,5 +1,5 @@
 ## 1. 接線準備
-[[https://github.com/fahsuanlin/tw_manuals/master/images/seeg_1.png]]
+[[https://github.com/fahsuanlin/tw_manuals/blob/master/images/seeg_1.png]]
 
 ①. 拿出監控室的桌機、螢幕及週邊物品後,先插電源線開機, 接上螢幕
 
