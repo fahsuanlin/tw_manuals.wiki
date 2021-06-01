@@ -67,9 +67,21 @@ etc_render_fsbrain('surf','orig','hemi','lh','subject','SEEG_020_post','vol',mri
 3. 開始電極定位 
 
 * 在出現的orig brain surface任一點則會出現受試者的T1影像, 按鍵盤w會出現座標視窗 
+
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/seeg_electrode_1.png]]
+
 * 按鍵盤e會出現電極設定視窗, 在電極設定視窗上點選+/-後, 可以新增/刪除電極 
+
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/seeg_electrode_2.png]]
+
 * 新增電極後, 依照受試者plan, 設定電極名稱、電極數目及間隔大小
+
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/seeg_electrode_3.png]]
+
 * 在T1影像上找到該電極的第一顆位置後, 點選G, 並在R前打勾, 在orig brain surface上可以看到虛擬電極將移動整排電極, 開啟旋轉模式, 再在T1影像上找到該電極第六顆或後面幾顆的位置, 調整旋轉角度, 使虛擬電極在T1影像重疊到電極位置 
+
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/seeg_electrode_4.png]]
+
 * 設定好所有電極後, 在電極設定視窗按下儲存, 若受試者左右腦都有電極, 則在生成的mat檔後面加註*_lh.mat或_rh.mat
 * 按鍵盤h會出現說明: 
 ```
