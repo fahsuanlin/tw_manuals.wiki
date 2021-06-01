@@ -1,4 +1,8 @@
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/digitizer_1.png]]
+
 ## 1. PATRIOT接線準備
+
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/digitizer_2.png]]
 
 先將source接好後, 再接stylus及sensor, 確認機器後方switch是在off的位置, 再將電源線插上, 並把RS232接好筆電後, 開始準備設置定位系統。
 
@@ -8,7 +12,13 @@
 
 以下需要首次設定
 
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/digitizer_3.png]]
+
 * 根據Polhemus Patriot Manual, 全部的pin都在down的位置 
+
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/digitizer_4.png]]
+
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/digitizer_5.png]]
 
 在電腦裡設定
 * 每秒位元數: 115200 
@@ -17,6 +27,7 @@
 * 停止位元: 1 
 * 流量控制: none
 
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/digitizer_6.png]]
 
 在MATLAB command window中輸入brainstorm, 確認settings是選跟裝置管理員相同的com port number
 
