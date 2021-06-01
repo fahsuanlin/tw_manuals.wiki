@@ -1,6 +1,5 @@
 ## 1. 接線準備
-[[/images/seeg_1.png]]
-[[https://github.com/fahsuanlin/tw_manuals/blob/master/images/seeg_1.png]]
+[[https://github.com/fahsuanlin/tw_manuals/blob/main/images/seeg_1.png]]
 
 ①. 拿出監控室的桌機、螢幕及週邊物品後,先插電源線開機, 接上螢幕
 
@@ -16,16 +15,16 @@
 * 在開啟* 移動監視器後, 記錄臨床使用的montage列表, 新增重新錄製(returning)錄影後檔名為Nissen, 確認channels (A1, A2, DC1, c179, c180(看插的音源孔數字)) turn on, edit - setting-montage新增兩條channel (DC1及c180-c179), 更改顯示顏色及顯示位置
 
 實驗開始前要先播放emotion其中一段, 注意trigger是否有成功的送出
- [[https://github.com/fahsuanlin/tw_manuals/blob/master/images/seeg_2.png]]
+ [[https://github.com/fahsuanlin/tw_manuals/blob/main/images/seeg_2.png]]
 
 * 使用筆電時, trigger線分別接USB port及透過DAQ接壁上seeg box, 其他週邊與桌機接法相同
 * DAQ盒子上針腳是插在pin **12**及**13**上
-  [[https://github.com/fahsuanlin/tw_manuals/blob/master/images/seeg_3.png]]
+  [[https://github.com/fahsuanlin/tw_manuals/blob/main/images/seeg_3.png]]
 * 將擴音器背側的開關開啟後, 因為電源線接觸不良, 所以實驗前要特別確認放大器前側是否有亮藍燈
 * 開始前先測試音量, 需要再調整擴音器
 
 ## 2. 實驗流程及注意事項
- [[https://github.com/fahsuanlin/tw_manuals/blob/master/images/seeg_4.png]]
+ [[https://github.com/fahsuanlin/tw_manuals/blob/main/images/seeg_4.png]]
 
 * 實驗開始前, 讓受試者調整好坐姿, 確保螢幕在視線中央, 並提醒過程盡量不要移動
 * 每個實驗前後都會送出trigger, 紀錄起始和結束時間
